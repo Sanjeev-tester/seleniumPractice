@@ -1,0 +1,23 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": ["integer","string"]
+      },
+      "name": {
+        "type": "string"
+      },
+      "data": {
+        "type": ["object","null"],
+        "properties": {
+          "color": {"type": "string"},
+          "capacity": {"type": "string"}
+        }
+      }
+    },
+    "required": ["id","name","data"]
+
+  }
+}
